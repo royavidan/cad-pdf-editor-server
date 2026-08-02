@@ -4,7 +4,7 @@
   "description": "",
   "main": "build/server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node build/server.js",
     "dev": "tsx server.ts",
     "build": "tsc -p ."
   },
